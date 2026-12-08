@@ -4,7 +4,8 @@ All notable changes to this project will be documented in this file.
 
 # [Unreleased]
 
--
+- Bump `metrics` to 0.25 and `metrics-exporter-prometheus` to 0.19
+- Bump MSRV to `1.85`
 
 # [0.10.1] - 2026-07-31
 
