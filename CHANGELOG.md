@@ -4,8 +4,14 @@ All notable changes to this project will be documented in this file.
 
 # [Unreleased]
 
-- Bump `metrics` to 0.25 and `metrics-exporter-prometheus` to 0.19
-- Bump MSRV to `1.85`
+-
+
+# [0.11.0] - 2026-12-08
+
+### Changed
+
+- Bump `metrics` to `0.25` and `metrics-exporter-prometheus` to `0.19`. [\#95]
+- Bump MSRV to `1.85`. [\#95]
 
 # [0.10.1] - 2026-07-31
 
@@ -160,7 +166,7 @@ All notable changes to this project will be documented in this file.
 
 First version.
 
-[unreleased]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.10.1..master
+[unreleased]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.11.0..master
 [0.2.0]: https://github.com/Ptrskay3/axum-prometheus/compare/9fb600d7d9ac2e6d38e6399119fc7ba7f25d5fe0...756dc67bf2baae2de406e012bdaa2334ce0fcdcb
 [0.3.0]: https://github.com/Ptrskay3/axum-prometheus/compare/axum-0.6...release/0.3
 [0.3.1]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.3...release/0.3.1
@@ -176,5 +182,7 @@ First version.
 [0.9.0]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.8.0...release/0.9.0
 [0.10.0]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.9.0...release/0.10.0
 [0.10.1]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.10.0...release/0.10.1
+[0.11.0]: https://github.com/Ptrskay3/axum-prometheus/compare/release/0.10.1...release/0.11.0
 [\#28]: https://github.com/Ptrskay3/axum-prometheus/pull/28
 [\#91]: https://github.com/Ptrskay3/axum-prometheus/pull/91
+[\#95]: https://github.com/Ptrskay3/axum-prometheus/pull/95
