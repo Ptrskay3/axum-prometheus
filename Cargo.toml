@@ -1,11 +1,11 @@
 [package]
 name = "axum-prometheus"
-version = "0.10.1"
+version = "0.11.0"
 edition = "2021"
 homepage = "https://github.com/Ptrskay3/axum-prometheus"
 license = "MIT"
 description = "A tower middleware to collect and export HTTP metrics for Axum"
-rust-version = "1.75"
+rust-version = "1.85"
 keywords = ["axum", "prometheus", "metrics"]
 categories = ["asynchronous", "network-programming", "web-programming", "development-tools::profiling"]
 repository = "https://github.com/Ptrskay3/axum-prometheus"
@@ -14,8 +14,8 @@ repository = "https://github.com/Ptrskay3/axum-prometheus"
 axum = "0.8"
 http = "1.5"
 http-body = "1.1"
-metrics = "0.24.6"
-metrics-exporter-prometheus = { version = "0.18.3", optional = true, default-features = false }
+metrics = "0.25"
+metrics-exporter-prometheus = { version = "0.19", optional = true, default-features = false }
 pin-project-lite = "0.2.17"
 tower = "0.5"
 tokio = { version = "1.53", features = ["rt-multi-thread", "macros"] }
